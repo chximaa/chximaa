@@ -17,8 +17,8 @@ jobs:
         with:
           github_user_name: chximaa
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#FF69B4&color_dots=#FCE4EC,#F8BBD0,#F48FB1,#EC407A,#AD1457
+            dist/github-snake-dark.svg?color_snake=#FFB6C1&color_dots=#2D1B26,#633447,#A64D6D,#D96B91,#FFB6C1
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
